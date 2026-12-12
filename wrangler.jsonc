@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "mio-ticket-system",
-  "main": "src/worker.js",
+  "name": "snowy-cloud-3948",
+  "main": "worker.js",
   "compatibility_date": "2026-12-12",
   "assets": {
     "directory": "./public",
@@ -11,7 +11,7 @@
     {
       "binding": "DB",
       "database_name": "mio-orders",
-      "database_id": "PASTE_YOUR_D1_DATABASE_ID_HERE"
+      "database_id": "1c606e49-298d-47bd-a479-1c996bb0173d"
     }
   ]
 }
